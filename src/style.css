@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-primary text-on-primary;
+  }
+}
+
+@layer utilities {
+  .display-xxl {
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1.92px;
+  }
+
+  .display-xl {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1.44px;
+  }
+
+  .display-lg {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.72px;
+  }
+
+  .display-md {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  .heading-lg {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .heading-md {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  .body-lg {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.55;
+  }
+
+  .body-md {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .btn-md {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  .caption {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+  }
+
+  .micro {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.45;
+  }
+
+  @media (max-width: 767px) {
+    .display-xxl {
+      font-size: 36px;
+      letter-spacing: -0.72px;
+    }
+    .display-xl {
+      font-size: 28px;
+      letter-spacing: -0.42px;
+    }
+  }
+}
